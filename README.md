@@ -71,7 +71,6 @@ src/
 │   │       └── JavaTestIntermediateApplication.java
 │   └── resources/
 │       ├── application.properties
-│       └── data.sql             # Initial data
 └── test/                       # Test files
 ```
 
